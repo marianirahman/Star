@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Aetheris SkyLux Designer",
+  "description": "A high-end aircraft design studio where users can conceive, customize, and visualize ultra-luxurious private jets using generative AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
